@@ -1,3 +1,3 @@
 Welcome to the Unity wiki!
 
-This repository is solely for projects under Unity.
+This repository is only for project(s) that are done under unity and in C#.
